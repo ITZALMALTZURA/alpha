@@ -134,9 +134,9 @@ $proyectos = $stmt->fetchAll(PDO::FETCH_ASSOC);
                                     <td>$<?= number_format($p['presupuesto'], 2) ?></td>
                                     <td>
                                         <?php if ($p['prioridad'] == 1): ?>
-                                            <span class="badge bg-dark">Alta</span>
+                                            <span class="badge bg-danger">Alta</span>
                                         <?php elseif ($p['prioridad'] == 2): ?>
-                                            <span class="badge bg-dark text-dark">Media</span>
+                                            <span class="badge bg-warning">Media</span>
                                         <?php else: ?>
                                             <span class="badge bg-secondary">Baja</span>
                                         <?php endif; ?>
